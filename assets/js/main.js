@@ -197,7 +197,7 @@
       const endpoint = form.getAttribute('data-endpoint');
 
       if (!endpoint) {
-        const mailto = form.getAttribute('data-mailto') || 'hello@scalora.com';
+        const mailto = form.getAttribute('data-mailto') || 'agencyscalora@gmail.com';
         location.href = 'mailto:' + encodeURIComponent(mailto) + '?subject=' +
           encodeURIComponent('Audit request from ' + (fd.get('name') || '')) +
           '&body=' + encodeURIComponent('Email: ' + (fd.get('email') || '') + '\nBusiness: ' + (fd.get('business') || '') + '\n\n' + (fd.get('message') || ''));
@@ -218,7 +218,10 @@
           const payload = Object.fromEntries(fd.entries());
           res = await fetch(endpoint, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
             body: JSON.stringify(payload)
           });
         }
@@ -235,7 +238,7 @@
       } catch (err) {
         if (status) {
           status.className = 'form-status err';
-          status.textContent = err.message || 'Something went wrong. Please email hello@scalora.com.';
+          status.textContent = err.message || 'Something went wrong. Please email agencyscalora@gmail.com.';
         }
       } finally {
         if (btn) btn.disabled = false;
