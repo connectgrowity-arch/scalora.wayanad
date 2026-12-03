@@ -1,107 +1,42 @@
-# Scalora — Modern React + TypeScript + Tailwind CSS
+# Scalora — WordPress Theme + WordPress-Style Node.js CMS
 
-This project is a modern, modular conversion of the Scalora digital agency website, built with **React 18**, **TypeScript**, **Tailwind CSS**, **Vite**, SEO Schema markup, and a built-in **WordPress-style CMS Studio**, fully configured for **GitHub** and **GitHub Pages** hosting.
+This workspace upgrades the single-file Scalora landing page into both an installable **WordPress Theme** and a runnable **WordPress-style Node.js CMS**.
 
----
-
-## 🚀 Key Highlights
-
-1. **Modern Frontend Architecture**:
-   - **React 18** with functional components & custom hooks (`useCardGlow`, `useReducedMotion`).
-   - **TypeScript** (`strict: true`) for services, process steps, forms, and 3D sphere physics.
-   - **Tailwind CSS v3** configured with Scalora's brand palette (`#0B0A0F` dark background, `#5C6CFF` indigo accent) and brand typography (**Space Grotesk** display/headings + **Inter** body/labels).
-   - **Vite 6** configured with relative `base: './'` for seamless GitHub Pages subpath deployment.
-
-2. **SEO & Discoverability Ready**:
-   - Full Open Graph & Twitter/X Cards, canonical URL, crawler directives, PWA `manifest.json`, `robots.txt`, `sitemap.xml`, and JSON-LD Schema (`Organization`, `WebSite`, `FAQPage`).
-
-3. **Extracted Media Assets**:
-   - `public/assets/showreel.mp4` (~976 KB)
-   - `public/assets/logo.jpg` & `public/assets/logo-footer.jpg`
+## What Was Added
+- **Geometric Dot-Sphere Favicons**: `favicon.svg`, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `android-chrome-192x192.png`, `android-chrome-512x512.png`, `site.webmanifest`, and `og-image.png` (`1200x630`).
+- **SEO Friendly Architecture**:
+  - Canonical URLs, `robots` meta tags, Open Graph (`og:*`), and Twitter Summary Large Image cards.
+  - Schema.org JSON-LD graph (`ProfessionalService`, `WebSite`, `BlogPosting`, `BreadcrumbList`).
+  - Dynamic `/sitemap.xml` and `/robots.txt`.
+  - Per-post and per-page SEO Title & Meta Description fields.
+- **Mobile Friendly Upgrades**:
+  - Accessible full-screen mobile hamburger drawer (`#mobile-drawer`) with keyboard `Escape` support.
+  - Zero horizontal overflow (`overflow-x: clip`), `44px+` touch targets, responsive hero dot-sphere canvas, and single/two-column breakpoints.
 
 ---
 
-## 📁 GitHub Repository Structure
-
-```text
-saro/
-├── .github/
-│   └── workflows/
-│       └── deploy.yml       <-- GitHub Actions auto-build & deploy to GitHub Pages
-├── docs/                    <-- Static GitHub Pages fallback folder (zero-build deploy)
-│   ├── index.html
-│   ├── admin.html
-│   ├── .nojekyll
-│   ├── assets/
-│   └── data/site-content.json
-├── public/
-│   ├── .nojekyll
-│   ├── admin.html           <-- CMS Admin Studio (works locally & on GitHub Pages)
-│   ├── manifest.json
-│   ├── robots.txt
-│   ├── sitemap.xml
-│   ├── assets/
-│   └── data/site-content.json
-├── data/
-│   └── site-content.json    <-- Local server CMS database
-├── src/
-│   ├── components/          <-- 13 modular TSX components
-│   ├── hooks/
-│   ├── types/
-│   ├── utils/
-│   ├── App.tsx
-│   ├── index.css
-│   ├── main.tsx
-│   └── vite-env.d.ts
-├── .gitignore
-├── index.html
-├── preview.html             <-- Standalone local preview
-├── server.ps1               <-- Zero-dependency Windows HTTP + CMS API server
-├── START-WEBSITE.bat        <-- One-click Windows launcher
-├── LICENSE
-├── package.json
-├── tailwind.config.js
-├── tsconfig.json
-└── vite.config.ts
-```
+## Option 1: Install the WordPress Theme (`.zip`)
+1. Open your WordPress Admin Dashboard (`/wp-admin`).
+2. Go to **Appearance → Themes → Add New → Upload Theme**.
+3. Upload `scalora-wp-theme.zip` and click **Activate**.
+4. Manage content in WordPress:
+   - **Services** custom post type (`Services` in sidebar)
+   - **Posts** (Blog / Insights) & **Pages** with built-in **Scalora SEO Settings** meta box
+   - **Audit Leads** inbox (`Audit Leads` in sidebar) populated by the homepage form
+   - **Appearance → Customize → Scalora CMS & Content** for Hero, Headings, Contact Email, Social URLs, and Global SEO.
 
 ---
 
-## 🌐 Deploying to GitHub & GitHub Pages (`connectgrowity-arch/scalora.wayanad`)
+## Option 2: Run the Local Node.js CMS Preview Immediately
+No external dependencies (`npm install` not required):
 
-1. **Push or upload** this folder to `https://github.com/connectgrowity-arch/scalora.wayanad.git`:
-   ```bash
-   git init
-   git add .
-   git commit -m "Deploy Scalora website"
-   git branch -M main
-   git remote add origin https://github.com/connectgrowity-arch/scalora.wayanad.git
-   git push -u origin main
-   ```
-2. Open your repository on GitHub and go to **Settings → Pages**.
-3. Choose **either** deployment option:
-   - **Option A — GitHub Actions (Recommended)**:
-     Under **Build and deployment → Source**, select **GitHub Actions**. GitHub will automatically run `.github/workflows/deploy.yml`, compile the TypeScript + React + Tailwind source (`npm install && npm run build`), and publish your site live!
-   - **Option B — Static Branch Hosting (`/docs`)**:
-     Under **Build and deployment → Source**, select **Deploy from a branch**, pick `main` and folder **`/docs`**, and click **Save**. Your site and CMS go live immediately at `https://connectgrowity-arch.github.io/scalora.wayanad/`.
-
----
-
-## 🛠️ WordPress-Style CMS Admin Studio
-
-- **Local Server**: Open `http://localhost:3000/admin` (or `/wp-admin`) to edit content and save directly to `data/site-content.json`.
-- **GitHub Pages (Static)**: Open `https://connectgrowity-arch.github.io/scalora.wayanad/admin.html` to edit sections in browser storage and click **⬇ Export JSON** to download `site-content.json` for committing to GitHub.
-
----
-
-## 💻 Running Locally
-
-### Option 1: One-Click Windows Server (Zero Node Required)
-Double-click **`START-WEBSITE.bat`** to start `server.ps1` and open `http://localhost:3000`.
-
-### Option 2: Vite Dev Server (With Node.js)
 ```bash
-npm install
-npm run dev
-npm run build
+node cms-app/server.js
 ```
+
+- **Website**: `http://localhost:3080`
+- **Blog / Insights**: `http://localhost:3080/blog`
+- **CMS Admin Dashboard**: `http://localhost:3080/wp-admin`
+  - Default login: `admin` / `scalora2026`
+- **XML Sitemap**: `http://localhost:3080/sitemap.xml`
+- **Robots.txt**: `http://localhost:3080/robots.txt`
