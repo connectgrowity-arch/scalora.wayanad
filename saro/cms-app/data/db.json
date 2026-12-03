@@ -1,0 +1,212 @@
+{
+  "site": {
+    "name": "Scalora",
+    "tagline": "Digital presence, scaled.",
+    "contactEmail": "hello@scalora.com",
+    "seoTitle": "Scalora: Digital presence, scaled.",
+    "seoDescription": "Scalora builds fast mobile-first websites, runs social media and designs brands so your business is seen, followed and chosen.",
+    "robotsIndex": true,
+    "heroHeadline": "Digital presence, scaled.",
+    "heroSubtitle": "Scalora builds your website, runs your social media and designs your brand, so more of the right people find you, follow you and choose you.",
+    "heroCtaPrimary": "Get a free audit",
+    "heroCtaSecondary": "See what we do",
+    "heroTags": [
+      "Facebook",
+      "Instagram",
+      "LinkedIn",
+      "YouTube",
+      "Google"
+    ],
+    "servicesHeading": "Everything your business needs online.",
+    "stepsHeading": "Four steps. Each one bigger than the last.",
+    "scoreHeading": "How present is your business?",
+    "insightsHeading": "What’s new in digital marketing.",
+    "contactHeading": "Let’s scale your presence.",
+    "footerText": "Websites, social media and design for growing businesses.",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "youtube": ""
+    }
+  },
+  "services": [
+    {
+      "id": "svc-1",
+      "eyebrow": "Start here",
+      "title": "Digital audit",
+      "description": "We review your website, search, profiles and competitors, then tell you what to fix first.",
+      "platforms": [],
+      "wide": false
+    },
+    {
+      "id": "svc-2",
+      "eyebrow": "Build",
+      "title": "Websites",
+      "description": "Fast, mobile-first sites that make it easy to call, book or buy.",
+      "platforms": [],
+      "wide": false
+    },
+    {
+      "id": "svc-3",
+      "eyebrow": "Platforms",
+      "title": "Social media",
+      "description": "Profiles set up and branded so you look like one company everywhere.",
+      "platforms": [
+        "Facebook",
+        "Instagram",
+        "LinkedIn",
+        "YouTube"
+      ],
+      "wide": false
+    },
+    {
+      "id": "svc-4",
+      "eyebrow": "Look",
+      "title": "Design and branding",
+      "description": "Logo, colours, templates, posts and ads people recognise at a glance.",
+      "platforms": [],
+      "wide": false
+    },
+    {
+      "id": "svc-5",
+      "eyebrow": "Every day",
+      "title": "Social media management",
+      "description": "Posts and short videos made and published for you, with replies and a monthly report.",
+      "platforms": [],
+      "wide": false
+    },
+    {
+      "id": "svc-6",
+      "eyebrow": "Scale",
+      "title": "Ads and growth",
+      "description": "Paid campaigns on Meta, Google and YouTube, tracked to enquiries and sales.",
+      "platforms": [],
+      "wide": false
+    }
+  ],
+  "steps": [
+    {
+      "title": "Analyse",
+      "description": "We audit your digital footprint and your competitors."
+    },
+    {
+      "title": "Plan",
+      "description": "A simple roadmap with priorities, timing and cost."
+    },
+    {
+      "title": "Build",
+      "description": "Website, profiles and content, launched together."
+    },
+    {
+      "title": "Grow",
+      "description": "We manage, measure and improve every month."
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "slug": "people-ask-ai-not-just-google",
+      "category": "Search",
+      "title": "People ask AI, not just Google.",
+      "excerpt": "Answer engines and social search favour clear, expert content. We structure yours to be found and quoted.",
+      "content": "<p>Search behaviour has shifted. Customers now ask AI assistants, TikTok, Instagram and Google Business before visiting a website.</p><h2>Structure content for answers</h2><p>To get quoted by answer engines and rank cleanly in organic search, every core service page needs clear headings, direct answers, Schema.org structured data, and real proof of expertise.</p><h2>Technical foundations still win</h2><ul><li>Fast mobile rendering with zero layout shift</li><li>Clean canonical URLs and XML sitemaps</li><li>Structured JSON-LD for Organization, Services and Articles</li></ul>",
+      "seoTitle": "AI Search & SEO: How to Get Found and Quoted | Scalora",
+      "seoDescription": "Answer engines and social search favour clear, expert content. Learn how Scalora structures pages and Schema.org data to rank and get quoted.",
+      "publishedAt": "2026-11-28",
+      "status": "published"
+    },
+    {
+      "id": "post-2",
+      "slug": "short-vertical-video-leads",
+      "category": "Video",
+      "title": "Short vertical video leads.",
+      "excerpt": "Reels, Shorts and TikTok drive most social attention, so we plan, shoot and edit it for you.",
+      "content": "<p>Short-form vertical video remains the fastest way for growing businesses to earn attention without inflating ad spend.</p><h2>Hook, value, clear next step</h2><p>We script concise 30-to-45 second clips around real customer questions, film in batches, and publish consistently across Instagram Reels, YouTube Shorts and LinkedIn.</p>",
+      "seoTitle": "Short Vertical Video Strategy for Businesses | Scalora",
+      "seoDescription": "Reels, YouTube Shorts and TikTok drive organic reach. See how Scalora plans, shoots and edits short vertical video for brands.",
+      "publishedAt": "2026-11-24",
+      "status": "published"
+    },
+    {
+      "id": "post-3",
+      "slug": "social-is-a-shop",
+      "category": "Commerce",
+      "title": "Social is a shop.",
+      "excerpt": "Customers discover, compare and buy inside the app, often within minutes.",
+      "content": "<p>Social platforms are no longer just top-of-funnel awareness channels—they act as storefronts, review hubs, and direct booking counters.</p><h2>Remove friction from profile to checkout</h2><p>From consistent branding and pinned offers to fast mobile landing pages, every touchpoint should make it effortless to call, book or buy.</p>",
+      "seoTitle": "Social Commerce: Turning Profiles Into Storefronts | Scalora",
+      "seoDescription": "Customers discover, compare and buy inside social apps. Learn how to connect your profiles to fast mobile conversion pages.",
+      "publishedAt": "2026-11-18",
+      "status": "published"
+    },
+    {
+      "id": "post-4",
+      "slug": "ai-at-work-humans-in-charge",
+      "category": "AI at work",
+      "title": "Faster, with humans in charge.",
+      "excerpt": "AI speeds up research and drafts. Our team keeps your voice and the judgment.",
+      "content": "<p>Generic automated posts erode trust fast. We use AI tools to accelerate competitor research and structure, while senior strategists and designers shape your brand voice.</p>",
+      "seoTitle": "AI-Assisted Marketing With Human Judgment | Scalora",
+      "seoDescription": "AI speeds up research and drafts, while human strategists protect your brand voice and conversion judgment.",
+      "publishedAt": "2026-11-12",
+      "status": "published"
+    },
+    {
+      "id": "post-5",
+      "slug": "small-voices-real-trust",
+      "category": "Creators",
+      "title": "Small voices, real trust.",
+      "excerpt": "Micro-creators often earn more trust than big names.",
+      "content": "<p>Niche local and industry creators hold high-trust audiences. Partnering with credible micro-creators delivers higher engagement and stronger referral intent than broad vanity reach.</p>",
+      "seoTitle": "Micro-Creator Partnerships That Convert | Scalora",
+      "seoDescription": "Why micro-creators earn stronger buyer trust and better ROI for growing businesses.",
+      "publishedAt": "2026-11-06",
+      "status": "published"
+    },
+    {
+      "id": "post-6",
+      "slug": "own-your-audience",
+      "category": "Privacy",
+      "title": "Own your audience.",
+      "excerpt": "As tracking rules tighten, email, WhatsApp and first-party data matter more.",
+      "content": "<p>Third-party cookies and ad targeting keep shrinking. Building your own website, search presence, email list and direct inquiry funnel protects your pipeline long-term.</p>",
+      "seoTitle": "First-Party Audience Growth & Privacy-First Marketing | Scalora",
+      "seoDescription": "As tracking rules tighten, websites, SEO, email and direct channels give businesses durable audience ownership.",
+      "publishedAt": "2026-11-01",
+      "status": "published"
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "slug": "about",
+      "title": "About Scalora",
+      "excerpt": "We help growing businesses build a cohesive, high-converting digital presence.",
+      "content": "<p>Scalora brings websites, search visibility, brand design and daily social media management under one roof—so your business looks consistent and credible everywhere customers look.</p><h2>Why one connected team matters</h2><p>When your website, SEO, design and social media are run separately, messaging fractures and momentum stalls. We align all four around measurable enquiries and revenue.</p>",
+      "seoTitle": "About Scalora | Digital Presence Agency",
+      "seoDescription": "Learn how Scalora combines mobile-first web design, SEO, branding and social media management for growing businesses.",
+      "status": "published"
+    },
+    {
+      "id": "page-2",
+      "slug": "privacy",
+      "title": "Privacy Policy",
+      "excerpt": "How Scalora handles enquiry and website data responsibly.",
+      "content": "<p>We only collect the information you voluntarily submit through our audit request form—such as your name, business, email and goals—solely to respond to your enquiry.</p><p>We never sell or rent contact details to third parties. To update or delete your request data, email <a href=\"mailto:hello@scalora.com\">hello@scalora.com</a>.</p>",
+      "seoTitle": "Privacy Policy | Scalora",
+      "seoDescription": "Scalora privacy practices for website visitors and digital audit enquiries.",
+      "status": "published"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-1796274462196",
+      "name": "sajid",
+      "email": "cysajidkh@gmail.com",
+      "business": "wayanad",
+      "message": "not",
+      "createdAt": "2026-12-03 05:07"
+    }
+  ]
+}

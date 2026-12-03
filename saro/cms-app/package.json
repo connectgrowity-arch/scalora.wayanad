@@ -1,0 +1,13 @@
+{
+  "name": "scalora-cms",
+  "version": "1.0.0",
+  "description": "WordPress-style SEO-friendly Node.js CMS preview for Scalora",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:gh-pages": "node build-static.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
